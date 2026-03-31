@@ -1,0 +1,1 @@
+Upload only index.html and replace the old file.
